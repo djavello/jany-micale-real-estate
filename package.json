@@ -1,0 +1,20 @@
+{
+  "name": "jany-micale-real-estate",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "remotion": "4.0.550",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@fontsource/inter": "5.3.2",
+    "@fontsource/montserrat": "5.3.1",
+    "@fontsource/bodoni-moda": "5.3.1"
+  },
+  "scripts": {
+    "studio": "remotion studio Tour.jsx",
+    "render": "remotion render Tour.jsx JanyMicale out/recorrido.mp4 --concurrency=1 --codec=h264 --crf=15 --audio-codec=aac --audio-bitrate=256k",
+    "verificar": "node scripts/verificar.cjs --medios",
+    "test": "node scripts/verificar.cjs"
+  }
+}

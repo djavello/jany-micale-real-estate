@@ -1,0 +1,27 @@
+1
+00:00:00,167 --> 00:00:02,200
+Hoy estoy en Lehigh Acres
+
+2
+00:00:02,200 --> 00:00:02,967
+y le quiero mostrar
+
+3
+00:00:02,967 --> 00:00:04,000
+esta propiedad
+
+4
+00:00:04,000 --> 00:00:04,700
+que tiene algo
+
+5
+00:00:04,700 --> 00:00:05,733
+que a mí realmente
+
+6
+00:00:05,733 --> 00:00:06,467
+me encanta
+
+7
+00:00:06,467 --> 00:00:08,000
+espacio y privacidad
